@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>UEFA Champions League Portal</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🏆 UCL Portal
+</div>
+
+<nav>
+
+<a href="#">Bosh sahifa</a>
+<a href="#">O'yinlar</a>
+<a href="#">Jadval</a>
+<a href="#">Finallar</a>
+<a href="#">Klublar</a>
+<a href="#">Futbolchilar</a>
+<a href="#">Sozlamalar</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>
+UEFA Champions League Portal
+</h1>
+
+<p>
+2006-2025 statistikalar, finallar va rekordlar
+</p>
+
+<button onclick="setReminder()">
+🔔 Eslatma qo'yish
+</button>
+
+</section>
+
+<section>
+
+<h2>🏆 So'nggi Finallar</h2>
+
+<div class="card">
+2025 — PSG 5:0 Inter
+</div>
+
+<div class="card">
+2024 — Real Madrid 2:0 Dortmund
+</div>
+
+<div class="card">
+2023 — Manchester City 1:0 Inter
+</div>
+
+</section>
+
+<section>
+
+<h2>⚽ Top Futbolchilar</h2>
+
+<div class="card">
+Cristiano Ronaldo
+</div>
+
+<div class="card">
+Lionel Messi
+</div>
+
+<div class="card">
+Vinicius Junior
+</div>
+
+</section>
+
+<section>
+
+<h2>🏟 Top Klublar</h2>
+
+<input
+type="text"
+id="searchInput"
+placeholder="Klub qidirish..."
+onkeyup="searchClub()">
+
+<br><br>
+
+<div class="club-card card">
+Real Madrid
+</div>
+
+<div class="club-card card">
+Barcelona
+</div>
+
+<div class="club-card card">
+Bayern Munich
+</div>
+
+<div class="club-card card">
+Manchester City
+</div>
+
+</section>
+
+<section>
+
+<h2>⚙ Sozlamalar</h2>
+
+<button onclick="enableDarkMode()">
+🌙 Dark Mode
+</button>
+
+<button onclick="enableLightMode()">
+☀ Light Mode
+</button>
+
+</section>
+
+<footer>
+
+Owner: Alijonov Asadbek
+
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
